@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>INFOLearn | Belajar HTML dan CSS</title>
+<style>
+:root{--navy:#102747;--blue:#2463a6;--sky:#eaf3fc;--pale:#f5f8fc;--ink:#1c2b3a;--muted:#64748b;--white:#fff;--line:#dce5ef;--gold:#f2c45c;--green:#18794e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--ink);background:#f7f9fc;line-height:1.65}button,input{font:inherit}button{cursor:pointer}.topbar{background:var(--navy);color:white;padding:12px 5%;display:flex;align-items:center;justify-content:space-between;gap:18px;position:sticky;top:0;z-index:20;box-shadow:0 3px 16px #10274722}.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.4px;font-size:1.2rem}.brandmark{width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,#75b7ef,#fff);color:var(--navy);display:grid;place-items:center;font-weight:900}.nav{display:flex;gap:5px;flex-wrap:wrap;justify-content:flex-end}.nav button{border:0;background:transparent;color:#dce9f7;padding:8px 11px;border-radius:9px;font-size:.88rem}.nav button:hover,.nav button.active{background:#ffffff20;color:white}.menu-toggle{display:none;background:#ffffff20;border:0;color:white;border-radius:8px;padding:7px 10px}.page{display:none;max-width:1120px;margin:auto;padding:36px 24px 70px}.page.active{display:block}.hero{background:linear-gradient(115deg,#102747 0%,#1c568f 62%,#4389c8 100%);color:white;border-radius:24px;padding:54px 48px;position:relative;overflow:hidden;min-height:330px;display:flex;align-items:center}.hero:after{content:"";position:absolute;width:340px;height:340px;border:1px solid #ffffff35;border-radius:50%;right:-65px;top:-65px;box-shadow:0 0 0 35px #ffffff0b,0 0 0 75px #ffffff08}.hero-content{max-width:650px;position:relative;z-index:1}.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:.75rem;font-weight:800;color:#c8e2ff}.hero h1{font-size:clamp(2.2rem,5vw,3.7rem);line-height:1.12;margin:12px 0}.hero p{font-size:1.08rem;color:#e1efff;max-width:590px}.btn{border:0;border-radius:10px;padding:11px 17px;font-weight:700;background:var(--blue);color:white;display:inline-block;text-decoration:none}.btn:hover{filter:brightness(1.08)}.btn.light{background:white;color:var(--navy);margin-top:14px}.btn.outline{background:white;color:var(--blue);border:1px solid var(--line)}.section-head{margin:34px 0 18px}.section-head h2{margin:0;color:var(--navy);font-size:1.7rem}.section-head p{margin:5px 0;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:white;border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 5px 18px #18395b08}.card h3{margin:8px 0;color:var(--navy)}.card p{margin:5px 0;color:var(--muted)}.symbol{width:42px;height:42px;border-radius:12px;background:var(--sky);display:grid;place-items:center;font-size:1.25rem}.banner{background:var(--sky);border:1px solid #d7e8f8;border-radius:16px;padding:20px 22px;margin:20px 0}.banner strong{color:var(--navy)}.page-title{font-size:2rem;color:var(--navy);margin:0}.lead{color:var(--muted);max-width:800px}.two-col{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}.lesson{background:white;border:1px solid var(--line);padding:22px;border-radius:15px;margin:14px 0}.lesson h3{color:var(--navy);margin-top:0}.lesson ul{padding-left:22px}.pill{display:inline-block;border-radius:30px;padding:4px 10px;font-size:.76rem;font-weight:800;background:#eaf3fc;color:#245d96}.question{border:1px solid var(--line);background:white;border-radius:13px;padding:17px;margin:13px 0}.question p{font-weight:700;margin:0 0 10px}.option{display:block;padding:7px 9px;border-radius:8px;cursor:pointer}.option:hover{background:var(--pale)}.option input{margin-right:8px;accent-color:var(--blue)}.result{padding:15px;border-radius:12px;margin-top:15px;background:#eaf3fc;border:1px solid #cfe2f5}.result.good{background:#eaf7ef;border-color:#b9e2c8}.result.warn{background:#fff7e5;border-color:#f1d89b}.path-card{border-top:4px solid var(--blue)}.path-card.basic{border-top-color:#d49a24}.path-card.regular{border-top-color:#3275b8}.path-card.advanced{border-top-color:#23845c}.tag{font-size:.75rem;color:var(--muted);font-weight:700}.path-list{padding-left:20px}.small{font-size:.88rem;color:var(--muted)}.progress-track{height:9px;background:#e5edf5;border-radius:20px;overflow:hidden}.progress-fill{height:100%;width:0;background:var(--blue);transition:width .25s}.toolbar{display:flex;gap:8px;align-items:center}.toolbar button{border:1px solid #ffffff55;background:#ffffff16;color:white;border-radius:8px;padding:5px 9px}.site-footer{background:var(--navy);color:#d7e6f5;padding:24px 5%;text-align:center;font-size:.85rem}.site-footer strong{color:white}.muted-box{background:#f4f7fb;border:1px dashed #bdcddd;border-radius:12px;padding:16px}.reflection textarea{width:100%;min-height:90px;border:1px solid var(--line);border-radius:10px;padding:12px;font:inherit}.access-note{font-size:.85rem;color:var(--muted)}.hidden{display:none!important}
+@media(max-width:800px){.topbar{flex-wrap:wrap}.menu-toggle{display:block}.nav{display:none;width:100%;justify-content:flex-start}.nav.open{display:flex}.nav button{font-size:.82rem}.page{padding:24px 16px 50px}.hero{padding:35px 25px;min-height:290px}.grid{grid-template-columns:1fr 1fr}.two-col{grid-template-columns:1fr}}
+@media(max-width:520px){.grid{grid-template-columns:1fr}.hero h1{font-size:2.25rem}.page-title{font-size:1.7rem}.toolbar{margin-left:auto}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><div class="brandmark">I</div> INFOLearn</div>
+  <button class="menu-toggle" onclick="toggleMenu()" aria-label="Buka menu">☰ Menu</button>
+  <nav class="nav" id="nav">
+    <button class="active" data-page="home">Beranda</button>
+    <button data-page="diagnostic">Asesmen Awal</button>
+    <button data-page="materials">Materi</button>
+    <button data-page="pathways">Jalur Belajar</button>
+    <button data-page="activities">Aktivitas</button>
+    <button data-page="evaluation">Evaluasi</button>
+    <button data-page="guide">Panduan</button>
+  </nav>
+  <div class="toolbar"><button onclick="changeFont(-1)" title="Perkecil tulisan">A−</button><button onclick="changeFont(1)" title="Perbesar tulisan">A+</button></div>
+</header>
+
+<main>
+<section class="page active" id="home">
+  <div class="hero"><div class="hero-content">
+    <div class="eyebrow">Website pembelajaran digital · Kelas X SMK</div>
+    <h1>Belajar HTML dan CSS Jadi Lebih Mudah.</h1>
+    <p>Pelajari cara menyusun halaman web dengan HTML dan mempercantiknya menggunakan CSS bersama INFOLearn.</p>
+    <button class="btn light" onclick="showPage('diagnostic')">Mulai Belajar →</button>
+  </div></div>
+  <div class="section-head"><h2>Belajar dengan caramu</h2><p>Pelajari HTML dan CSS melalui materi, latihan, dan aktivitas yang beragam.</p></div>
+  <div class="grid">
+    <div class="card"><div class="symbol">📘</div><h3>Materi Terarah</h3><p>Materi disusun bertahap dari pengenalan sampai penerapan HTML dan CSS.</p></div>
+    <div class="card"><div class="symbol">🧭</div><h3>Jalur Belajar</h3><p>Pilih penguatan dasar, reguler, atau pengayaan berdasarkan hasil asesmen awal.</p></div>
+    <div class="card"><div class="symbol">💡</div><h3>Latihan dan Refleksi</h3><p>Uji pemahaman, lihat pembahasan, dan tentukan materi yang perlu dipelajari lagi.</p></div>
+  </div>
+  <div class="banner"><strong>Tujuan pembelajaran</strong><p>Setelah menggunakan INFOLearn, siswa diharapkan mampu menjelaskan konsep HTML dan CSS, membedakan jenis website, mengenali elemen website, memahami tata letak, serta menganalisis kebutuhan website sederhana.</p></div>
+  <div class="section-head"><h2>Alur belajar</h2></div>
+  <div class="grid">
+    <div class="card"><span class="pill">01</span><h3>Kenali kemampuanmu</h3><p>Kerjakan asesmen awal untuk melihat pemahaman awal.</p></div>
+    <div class="card"><span class="pill">02</span><h3>Pilih jalur belajar</h3><p>Gunakan panduan hasil asesmen untuk memilih materi yang sesuai.</p></div>
+    <div class="card"><span class="pill">03</span><h3>Belajar dan evaluasi</h3><p>Pelajari materi, lakukan aktivitas, lalu refleksikan hasilnya.</p></div>
+  </div>
+</section>
+
+<section class="page" id="diagnostic">
+  <h1 class="page-title">Kenali Kemampuan Awalmu</h1>
+  <p class="lead">Jawab 10 pertanyaan berikut untuk mengetahui pemahaman awal tentang HTML dan CSS. Hasilnya menjadi panduan memilih jalur belajar, bukan label kemampuan yang permanen.</p>
+  <div class="banner"><strong>Petunjuk:</strong> Pilih satu jawaban yang paling tepat pada setiap pertanyaan. Setelah selesai, tekan tombol Lihat Hasil.</div>
+  <form id="diagnosticForm">
+    <div id="diagnosticQuestions"></div>
+    <button class="btn" type="submit">Lihat Hasil Asesmen</button>
+    <button class="btn outline" type="button" onclick="resetQuiz('diagnosticForm','diagnosticResult')">Ulangi</button>
+  </form>
+  <div id="diagnosticResult" class="hidden"></div>
+  <div class="lesson"><h3>Pilihan cara belajar</h3><p>Kamu juga bisa mempertimbangkan cara belajar yang paling nyaman untukmu:</p>
+    <label class="option"><input type="radio" name="preference" value="teks"> Membaca penjelasan dan rangkuman.</label>
+    <label class="option"><input type="radio" name="preference" value="visual"> Melihat gambar, diagram, dan ilustrasi.</label>
+    <label class="option"><input type="radio" name="preference" value="praktik"> Mencoba latihan dan studi kasus.</label>
+    <p class="small">Pilihan ini menjadi preferensi awal. Kamu dapat mengubahnya kapan saja dan mengaturnya lebih lanjut pada halaman Jalur Belajar.</p>
+  </div>
+</section>
+
+<section class="page" id="materials">
+  <h1 class="page-title">Materi Pembelajaran HTML dan CSS</h1>
+  <p class="lead">Pelajari materi secara berurutan. HTML digunakan untuk menyusun struktur dan isi halaman, sedangkan CSS digunakan untuk mengatur tampilan halaman web.</p>
+  <div class="lesson"><span class="pill">Materi 01</span><h3>Pengenalan HTML dan CSS</h3>
+    <p><strong>HTML (HyperText Markup Language)</strong> adalah bahasa markup untuk menyusun struktur konten halaman web, seperti judul, paragraf, gambar, tautan, dan daftar.</p>
+    <p><strong>CSS (Cascading Style Sheets)</strong> adalah bahasa stylesheet untuk mengatur tampilan elemen HTML, seperti warna, ukuran teks, jarak, garis tepi, dan tata letak.</p>
+    <div class="muted-box"><strong>Contoh sederhana:</strong> HTML membuat sebuah judul tampil pada halaman, sedangkan CSS mengubah warna, ukuran, dan posisi judul tersebut.</div>
+    <p><strong>Coba pikirkan:</strong> Mengapa struktur konten dan pengaturan tampilan sebaiknya dipisahkan?</p>
+  </div>
+  <div class="lesson"><span class="pill">Materi 02</span><h3>Struktur Dasar Dokumen HTML</h3>
+    <p>Dokumen HTML memiliki struktur dasar yang memberi tahu browser bahwa dokumen menggunakan HTML dan menentukan bagian kepala serta isi halaman.</p>
+    <ul><li><strong>&lt;!DOCTYPE html&gt;:</strong> mendeklarasikan dokumen HTML5.</li><li><strong>&lt;html&gt;:</strong> elemen akar yang membungkus seluruh dokumen.</li><li><strong>&lt;head&gt;:</strong> memuat informasi dokumen, seperti judul dan metadata.</li><li><strong>&lt;title&gt;:</strong> menentukan judul pada tab browser.</li><li><strong>&lt;body&gt;:</strong> memuat konten yang ditampilkan pada halaman.</li></ul>
+    <div class="muted-box"><strong>Contoh struktur:</strong><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="id"&gt;
+&lt;head&gt;
+  &lt;title&gt;Halaman Pertamaku&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Halo, dunia!&lt;/h1&gt;
+  &lt;p&gt;Ini halaman web pertamaku.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre></div>
+  </div>
+  <div class="lesson"><span class="pill">Materi 03</span><h3>Elemen, Tag, dan Atribut HTML</h3>
+    <p>Tag ditulis menggunakan tanda kurung sudut. Sebagian besar elemen memiliki tag pembuka, isi, dan tag penutup.</p>
+    <ul><li><strong>&lt;h1&gt; sampai &lt;h6&gt;:</strong> membuat judul dengan tingkat hierarki.</li><li><strong>&lt;p&gt;:</strong> membuat paragraf.</li><li><strong>&lt;a&gt;:</strong> membuat tautan menggunakan atribut href.</li><li><strong>&lt;img&gt;:</strong> menampilkan gambar menggunakan atribut src dan alt.</li><li><strong>&lt;ul&gt;, &lt;ol&gt;, &lt;li&gt;:</strong> membuat daftar.</li><li><strong>class dan id:</strong> atribut untuk memberi identitas elemen dan membantu pemilihan elemen melalui CSS.</li></ul>
+    <p><strong>Contoh:</strong> <code>&lt;a href="https://example.com"&gt;Kunjungi situs&lt;/a&gt;</code> membuat teks yang dapat diklik menuju alamat yang ditentukan.</p>
+  </div>
+  <div class="lesson"><span class="pill">Materi 04</span><h3>Pengenalan CSS dan Selector</h3>
+    <p>CSS ditulis dalam aturan yang terdiri dari selector dan blok deklarasi. Setiap deklarasi berisi properti dan nilai.</p>
+    <ul><li><strong>Selector elemen:</strong> memilih elemen berdasarkan nama tag, misalnya <code>p</code>.</li><li><strong>Selector class:</strong> memilih elemen dengan class tertentu, ditulis dengan titik, misalnya <code>.kartu</code>.</li><li><strong>Selector id:</strong> memilih elemen dengan id tertentu, ditulis dengan pagar, misalnya <code>#judul</code>.</li><li><strong>Properti:</strong> aspek tampilan yang diatur, misalnya <code>color</code> atau <code>font-size</code>.</li><li><strong>Nilai:</strong> pengaturan untuk properti, misalnya <code>blue</code> atau <code>20px</code>.</li></ul>
+    <div class="muted-box"><strong>Contoh CSS:</strong><pre><code>h1 {
+  color: navy;
+  font-size: 32px;
+}
+.kartu {
+  background-color: #eef5ff;
+  padding: 16px;
+}</code></pre></div>
+  </div>
+  <div class="lesson"><span class="pill">Materi 05</span><h3>Mengatur Tampilan dan Tata Letak dengan CSS</h3>
+    <p>CSS dapat mengatur warna, tipografi, ukuran, jarak, garis tepi, dan susunan elemen. Model kotak (box model) terdiri dari content, padding, border, dan margin.</p>
+    <ul><li><strong>color dan background-color:</strong> mengatur warna teks dan latar.</li><li><strong>font-family dan font-size:</strong> mengatur jenis serta ukuran huruf.</li><li><strong>margin dan padding:</strong> mengatur jarak di luar dan di dalam elemen.</li><li><strong>border:</strong> memberi garis tepi.</li><li><strong>display: flex atau grid:</strong> membantu menyusun elemen dalam tata letak.</li><li><strong>Media query:</strong> menerapkan aturan CSS sesuai kondisi layar agar halaman lebih responsif.</li></ul>
+    <p><strong>Ingat:</strong> simpan CSS pada file terpisah berekstensi <code>.css</code>, lalu hubungkan ke HTML menggunakan <code>&lt;link rel="stylesheet" href="style.css"&gt;</code> di dalam elemen <code>&lt;head&gt;</code>.</p>
+  </div>
+</section>
+
+<section class="page" id="pathways">
+  <h1 class="page-title">Pilih Jalur Belajarmu</h1>
+  <p class="lead">Setiap siswa dapat membutuhkan tingkat penjelasan dan latihan yang berbeda. Gunakan hasil asesmen awal sebagai panduan, lalu pilih jalur yang paling sesuai. Kamu boleh berpindah jalur jika merasa perlu.</p>
+  <div class="grid">
+    <div class="card path-card basic"><span class="pill">Jalur 1 · Penguatan Dasar</span><h3>Mulai dari Dasar</h3><p>Untuk siswa yang masih ingin memperkuat pemahaman konsep awal.</p><ul class="path-list"><li>Pelajari pengertian HTML dan CSS.</li><li>Gunakan contoh halaman web yang sering dijumpai.</li><li>Kenali tag HTML dan properti CSS melalui fungsi sederhananya.</li><li>Kerjakan latihan pengenalan.</li></ul><button class="btn" onclick="showPage('materials');document.getElementById('materials').scrollIntoView()">Pelajari Materi</button></div>
+    <div class="card path-card regular"><span class="pill">Jalur 2 · Reguler</span><h3>Perkuat Pemahaman</h3><p>Untuk siswa yang sudah memahami konsep dasar dan siap menerapkannya.</p><ul class="path-list"><li>Pelajari lima topik materi.</li><li>Bandingkan penggunaan elemen HTML.</li><li>Identifikasi fungsi tag dan properti CSS.</li><li>Kerjakan latihan penerapan.</li></ul><button class="btn" onclick="showPage('activities')">Mulai Aktivitas</button></div>
+    <div class="card path-card advanced"><span class="pill">Jalur 3 · Pengayaan</span><h3>Tantang Dirimu</h3><p>Untuk siswa yang telah menguasai konsep dasar dan ingin menganalisis kasus.</p><ul class="path-list"><li>Analisis kebutuhan website sekolah.</li><li>Pilih tata letak yang sesuai.</li><li>Tentukan elemen yang dibutuhkan.</li><li>Jelaskan alasan rancanganmu.</li></ul><button class="btn" onclick="showPage('activities')">Kerjakan Tantangan</button></div>
+  </div>
+  <div class="banner"><strong>Panduan membaca hasil asesmen:</strong><p>0–40: pertimbangkan Jalur Penguatan Dasar. 50–70: pertimbangkan Jalur Reguler. 80–100: pertimbangkan Jalur Pengayaan. Rentang ini merupakan panduan awal dalam prototipe, bukan penilaian tetap terhadap kemampuan siswa.</p></div>
+  <div class="lesson" id="adaptivePlanner">
+    <h3>Sesuaikan dukungan belajarmu</h3>
+    <p>Rekomendasi ini menggabungkan hasil asesmen awal dengan pilihan dukungan yang kamu tentukan sendiri. Website tidak menebak kondisi emosi atau kebutuhan pribadi.</p>
+    <div class="two-col">
+      <div class="reflection">
+        <label for="studyMode"><strong>Cara penyajian yang paling membantumu</strong></label>
+        <select id="studyMode" onchange="updateLearningPlan()">
+          <option value="teks">Membaca penjelasan dan rangkuman</option>
+          <option value="visual">Melihat diagram dan ilustrasi</option>
+          <option value="praktik">Mencoba latihan dan studi kasus</option>
+        </select>
+      </div>
+      <div class="reflection">
+        <label for="interactionMode"><strong>Cara berinteraksi yang kamu pilih</strong></label>
+        <select id="interactionMode" onchange="updateLearningPlan()">
+          <option value="mandiri">Belajar mandiri terlebih dahulu</option>
+          <option value="pasangan">Berdiskusi dengan satu teman</option>
+          <option value="kelompok">Bekerja dalam kelompok</option>
+        </select>
+      </div>
+      <div class="reflection">
+        <label for="supportMode"><strong>Dukungan belajar yang kamu perlukan sekarang</strong></label>
+        <select id="supportMode" onchange="updateLearningPlan()">
+          <option value="bertahap">Petunjuk langkah demi langkah</option>
+          <option value="umpanbalik">Contoh dan umpan balik setelah mencoba</option>
+          <option value="tantangan">Tantangan mandiri yang lebih kompleks</option>
+        </select>
+      </div>
+    </div>
+    <button class="btn" type="button" onclick="updateLearningPlan()">Tampilkan saran belajarku</button>
+    <div id="adaptivePlan" class="result" aria-live="polite">
+      <strong>Saran awal:</strong> Kerjakan asesmen awal, lalu pilih cara penyajian, interaksi, dan dukungan yang paling sesuai.
+    </div>
+    <p class="small">Pilihan ini hanya digunakan untuk menampilkan saran pada halaman saat ini. Pilihan tidak disimpan dan dapat diubah kapan saja. Semua materi tetap dapat dibuka.</p>
+  </div>
+</section>
+
+<section class="page" id="activities">
+  <h1 class="page-title">Aktivitas Pembelajaran</h1>
+  <p class="lead">Gunakan pengetahuan HTML dan CSS untuk membuat halaman web sederhana dan menyelesaikan tantangan desain.</p>
+  <div class="two-col">
+    <div class="lesson"><span class="pill">Aktivitas Individu</span><h3>Buat Halaman Profil Sederhana</h3><p>Buat sebuah halaman profil diri menggunakan HTML.</p><ol><li>Tambahkan judul halaman menggunakan elemen heading.</li><li>Tulis paragraf perkenalan menggunakan elemen p.</li><li>Tambahkan daftar hobi menggunakan ul dan li.</li><li>Tambahkan tautan atau gambar dengan atribut yang sesuai.</li></ol><p class="small">Coba jalankan file HTML melalui browser dan periksa hasilnya.</p></div>
+    <div class="lesson"><span class="pill">Aktivitas Kelompok</span><h3>Rancang Tampilan Website Kelas</h3><p>Bersama kelompok, buat rancangan halaman informasi kelas.</p><ol><li>Tentukan konten dan bagian halaman.</li><li>Susun struktur menggunakan elemen HTML semantik.</li><li>Tentukan warna, tipografi, dan jarak melalui CSS.</li><li>Gunakan Flexbox atau Grid untuk tata letak.</li><li>Pastikan tampilan tetap nyaman di layar ponsel.</li></ol><p class="small">Setiap anggota kelompok mendapat kesempatan menyampaikan ide dan menguji hasil.</p></div>
+  </div>
+  <div class="lesson"><h3>Tantangan Pemecahan Masalah</h3><p>Buat halaman promosi kegiatan sekolah yang memiliki header, bagian informasi kegiatan, gambar, daftar jadwal, dan tombol ajakan. Gunakan HTML untuk struktur serta CSS untuk tampilan. Jelaskan alasan pemilihan elemen, warna, dan tata letak.</p>
+    <div class="reflection"><label for="challenge"><strong>Catatan rancanganmu (tersimpan hanya selama halaman ini dibuka):</strong></label><textarea id="challenge" placeholder="Tuliskan struktur HTML, gaya CSS, dan alasan desainmu..."></textarea></div>
+  </div>
+</section>
+
+<section class="page" id="evaluation">
+  <h1 class="page-title">Evaluasi dan Refleksi</h1>
+  <p class="lead">Kerjakan kuis untuk memeriksa pemahamanmu setelah mempelajari materi. Baca pembahasan setelah melihat hasil.</p>
+  <form id="evaluationForm"><div id="evaluationQuestions"></div><button class="btn" type="submit">Periksa Jawaban</button><button class="btn outline" type="button" onclick="resetQuiz('evaluationForm','evaluationResult')">Ulangi Kuis</button></form>
+  <div id="evaluationResult" class="hidden"></div>
+  <div class="lesson"><h3>Refleksi Belajar</h3><p>Setelah belajar, coba jawab pertanyaan berikut untuk dirimu sendiri.</p>
+    <div class="reflection"><label for="reflect1"><strong>1. Materi apa yang paling mudah kamu pahami?</strong></label><textarea id="reflect1" placeholder="Tulis refleksimu..."></textarea></div>
+    <div class="reflection" style="margin-top:12px"><label for="reflect2"><strong>2. Materi apa yang masih perlu kamu pelajari kembali?</strong></label><textarea id="reflect2" placeholder="Tulis bagian yang ingin kamu pelajari lagi..."></textarea></div>
+    <div class="reflection" style="margin-top:12px"><label for="reflect3"><strong>3. Cara belajar apa yang paling membantumu?</strong></label><textarea id="reflect3" placeholder="Membaca, melihat ilustrasi, mencoba latihan, atau berdiskusi..."></textarea></div>
+  </div>
+</section>
+
+<section class="page" id="guide">
+  <h1 class="page-title">Panduan Belajar</h1>
+  <p class="lead">Beberapa petunjuk agar kamu dapat menggunakan INFOLearn dengan nyaman.</p>
+  <div class="lesson"><h3>Bagaimana cara menggunakan INFOLearn?</h3><ol><li>Buka halaman Asesmen Awal dan jawab pertanyaannya.</li><li>Lihat hasil asesmen sebagai panduan memilih jalur belajar.</li><li>Buka halaman Materi untuk mempelajari topik yang tersedia.</li><li>Kerjakan aktivitas individu atau kelompok.</li><li>Uji pemahaman melalui halaman Evaluasi dan lakukan refleksi.</li></ol></div>
+  <div class="lesson"><h3>Aksesibilitas dan kenyamanan</h3><ul><li>Gunakan tombol A+ dan A− pada bagian atas untuk mengubah ukuran tulisan.</li><li>Gunakan menu navigasi untuk berpindah halaman.</li><li>Pilih cara penyajian (teks, diagram, atau praktik), bentuk interaksi (mandiri, berpasangan, atau kelompok), dan dukungan bertahap pada halaman Jalur Belajar.</li><li>Beristirahatlah sejenak jika merasa lelah saat belajar menggunakan elemen. Kamu boleh mengubah jalur dan pilihan dukungan kapan saja.</li></ul></div>
+  <div class="lesson"><h3>Privasi dan penggunaan data</h3><p>Prototipe ini tidak meminta nama lengkap, alamat, nomor telepon, atau informasi pribadi sensitif. Jawaban kuis diproses di browser pada elemen yang digunakan dan tidak dikirim ke server. Hindari memasukkan informasi pribadi ke kolom refleksi.</p></div>
+  <div class="banner"><strong>Ingat!</strong><p>Hasil asesmen hanya membantu menentukan titik awal belajar. Hasil tersebut bukan label kemampuan dan bukan penentu bahwa seseorang hanya boleh menggunakan satu jalur belajar.</p></div>
+</section>
+</main>
+<footer class="site-footer"><strong>INFOLearn</strong><br>Website Pembelajaran Digital Adaptif · HTML dan CSS Kelas X SMK<br><span>Prototipe pembelajaran untuk keperluan proyek pendidikan.</span></footer>
+
+<script>
+const pages=['home','diagnostic','materials','pathways','activities','evaluation','guide'];
+function showPage(id){pages.forEach(p=>document.getElementById(p).classList.toggle('active',p===id));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));document.getElementById('nav').classList.remove('open');window.scrollTo({top:0,behavior:'smooth'});}
+document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+function toggleMenu(){document.getElementById('nav').classList.toggle('open')}
+let fontSize=16;function changeFont(d){fontSize=Math.max(14,Math.min(21,fontSize+d));document.body.style.fontSize=fontSize+'px'}
+let lastDiagnosticScore=null;
+function updateLearningPlan(){
+  const mode=document.getElementById('studyMode').value;
+  const interaction=document.getElementById('interactionMode').value;
+  const support=document.getElementById('supportMode').value;
+  let path='Reguler', difficulty='Pelajari lima topik secara berurutan dan lanjutkan dengan latihan penerapan.';
+  if(lastDiagnosticScore!==null){
+    if(lastDiagnosticScore<=40){path='Penguatan Dasar';difficulty='Ulangi pengertian website, contoh sederhana, jenis website, dan fungsi elemen.';}
+    else if(lastDiagnosticScore<=70){path='Reguler';difficulty='Pelajari lima topik secara berurutan, praktikkan elemen HTML, dan terapkan aturan CSS.';}
+    else{path='Pengayaan';difficulty='Rancang website sederhana, pilih struktur HTML dan tata letak CSS, lalu jelaskan alasan desain.';}
+  }
+  const modes={
+    teks:'Gunakan uraian materi dan rangkuman untuk menandai istilah penting.',
+    visual:'Amati diagram struktur dokumen HTML, hubungan selector CSS, dan tata letak halaman.',
+    praktik:'Kerjakan latihan menulis elemen HTML dan studi kasus desain halaman web.'
+  };
+  const interactions={
+    mandiri:'Mulai dengan membaca materi dan menulis jawaban sendiri sebelum berdiskusi.',
+    pasangan:'Bandingkan jawaban dengan satu teman dan saling menjelaskan alasan.',
+    kelompok:'Bagi peran dalam kelompok: pencatat kebutuhan, pembuat diagram, pemeriksa elemen, dan penyaji.'
+  };
+  const supports={
+    bertahap:'Pecah tugas menjadi langkah kecil: susun struktur HTML, tambahkan konten, tulis CSS, lalu uji halaman.',
+    umpanbalik:'Coba jawab terlebih dahulu, baca pembahasan evaluasi, lalu perbaiki bagian yang belum tepat.',
+    tantangan:'Tambahkan pertimbangan aksesibilitas, konsistensi desain, responsivitas, dan kemudahan pemeliharaan kode.'
+  };
+  document.getElementById('adaptivePlan').innerHTML=`<strong>Jalur yang disarankan: ${path}</strong><p>${difficulty}</p><p><strong>Metode penyajian:</strong> ${modes[mode]}</p><p><strong>Interaksi:</strong> ${interactions[interaction]}</p><p><strong>Dukungan:</strong> ${supports[support]}</p><p class="small">Saran ini bersifat fleksibel. Kamu boleh memilih jalur atau cara belajar lain.</p>`;
+}
+const diagnostic=[
+["HTML digunakan untuk ...",["Mengatur koneksi internet","Menyusun struktur dan konten halaman web","Mengedit video","Mengelola perangkat keras"],1],
+["CSS berfungsi untuk ...",["Mengatur tampilan halaman web","Menyimpan data pengguna","Membuat server","Mengirim email"],0],
+["Tag untuk membuat paragraf adalah ...",["<h1>","<img>","<p>","<a>"],2],
+["Elemen yang menjadi tempat konten halaman ditampilkan adalah ...",["<head>","<body>","<title>","<meta>"],1],
+["Atribut untuk menentukan alamat tujuan tautan adalah ...",["src","alt","href","class"],2],
+["Selector CSS untuk memilih class bernama kartu adalah ...",["#kartu",".kartu","kartu()","@kartu"],1],
+["Properti CSS untuk mengubah warna teks adalah ...",["font-size","background","color","padding"],2],
+["Properti untuk memberi jarak bagian dalam elemen adalah ...",["margin","padding","border","display"],1],
+["Tag untuk menampilkan gambar adalah ...",["<picturetext>","<img>","<image>","<photo>"],1],
+["Media query pada CSS berguna untuk ...",["Menghapus HTML","Membuat database","Menyesuaikan tampilan berdasarkan kondisi layar","Mengganti nama file"],2]
+];
+const evaluation=[
+["Apa peran utama HTML dalam pembuatan website?",["Mengatur warna halaman","Menyusun struktur dan konten halaman","Mengatur koneksi Wi-Fi","Menyimpan gambar"],1,"HTML membentuk struktur konten halaman web seperti judul, paragraf, gambar, dan tautan."],
+["Bahasa yang digunakan untuk mengatur tampilan halaman web adalah ...",["HTML","CSS","SQL","Python"],1,"CSS mengatur presentasi visual elemen HTML."],
+["Elemen HTML untuk judul utama biasanya menggunakan ...",["<h1>","<p>","<div>","<span>"],0,"Elemen h1 digunakan untuk judul tingkat utama."],
+["Bagian HTML yang memuat metadata dan tautan stylesheet adalah ...",["<body>","<footer>","<head>","<main>"],2,"Elemen head memuat metadata dan referensi stylesheet."],
+["Atribut src pada elemen img digunakan untuk ...",["Menentukan sumber/lokasi gambar","Mengatur warna gambar","Membuat judul","Memberi jarak"],0,"Atribut src menentukan sumber gambar yang akan ditampilkan."],
+["Selector CSS yang diawali tanda titik digunakan untuk memilih ...",["Elemen berdasarkan class","Elemen berdasarkan id","Semua tautan","Tag HTML saja"],0,"Selector class menggunakan tanda titik, misalnya .kartu."],
+["Properti CSS untuk mengatur ukuran teks adalah ...",["text-color","font-size","padding","border"],1,"font-size mengatur ukuran huruf."],
+["Apa fungsi margin pada box model?",["Jarak di luar border elemen","Jarak di dalam konten","Warna latar","Jenis huruf"],0,"Margin mengatur jarak di luar border elemen."],
+["Layout CSS yang dapat membantu menyusun item dalam baris atau kolom adalah ...",["Flexbox","DOCTYPE","href","alt"],0,"Flexbox membantu menyusun elemen secara fleksibel dalam satu dimensi."],
+["Media query digunakan untuk ...",["Membuat tag HTML baru","Menyesuaikan gaya berdasarkan kondisi seperti lebar layar","Menghapus stylesheet","Mengganti ekstensi gambar"],1,"Media query memungkinkan aturan CSS berbeda diterapkan pada ukuran atau kondisi layar tertentu."]
+];
+function renderQuestions(arr,container){document.getElementById(container).innerHTML=arr.map((q,i)=>`<div class="question"><p>${i+1}. ${q[0]}</p>${q[1].map((o,j)=>`<label class="option"><input type="radio" name="q${i}" value="${j}" required> ${String.fromCharCode(65+j)}. ${o}</label>`).join('')}</div>`).join('')}
+renderQuestions(diagnostic,'diagnosticQuestions');renderQuestions(evaluation,'evaluationQuestions');
+function resetQuiz(formId,resultId){document.getElementById(formId).reset();document.getElementById(resultId).className='hidden';document.getElementById(resultId).innerHTML=''}
+document.getElementById('diagnosticForm').addEventListener('submit',e=>{e.preventDefault();let score=0;diagnostic.forEach((q,i)=>{if(Number(new FormData(e.target).get('q'+i))===q[2])score++});let pct=score*10;lastDiagnosticScore=pct;let path=pct<=40?'Penguatan Dasar':pct<=70?'Reguler':'Pengayaan';let detail=pct<=40?'Kamu bisa mulai dengan memperkuat konsep dasar, menggunakan contoh sederhana, dan mengerjakan latihan pengenalan.':pct<=70?'Kamu bisa mempelajari materi secara berurutan dan melanjutkan dengan latihan penerapan.':'Kamu bisa mencoba studi kasus dan tantangan analisis rancangan website.';let r=document.getElementById('diagnosticResult');r.className='result';r.innerHTML=`<strong>Hasil asesmen: ${score} dari 10 (${pct}%)</strong><p>Jalur yang dapat kamu pertimbangkan: <strong>${path}</strong>.</p><p>${detail}</p><button class="btn" onclick="showPage('pathways')">Lihat Jalur Belajar</button>`;r.scrollIntoView({behavior:'smooth',block:'center'});updateLearningPlan()});
+document.getElementById('evaluationForm').addEventListener('submit',e=>{e.preventDefault();let score=0;let review='';evaluation.forEach((q,i)=>{let chosen=Number(new FormData(e.target).get('q'+i));if(chosen===q[2])score++;review+=`<p><strong>${i+1}. ${chosen===q[2]?'Benar':'Belum tepat'}.</strong> ${q[3]}</p>`});let pct=score*10;let r=document.getElementById('evaluationResult');r.className='result '+(pct>=70?'good':'warn');r.innerHTML=`<strong>Nilai latihan: ${score}/10 (${pct}%)</strong><p>${pct>=80?'Bagus! Kamu sudah menunjukkan pemahaman yang kuat. Coba lanjutkan dengan aktivitas pengayaan.':pct>=60?'Pemahamanmu mulai terbentuk. Pelajari pembahasan dan ulangi bagian yang masih membingungkan.':'Tidak apa-apa jika belum semua benar. Gunakan pembahasan untuk memperkuat pemahaman, lalu coba lagi.'}</p><h3>Pembahasan</h3>${review}`;r.scrollIntoView({behavior:'smooth',block:'center'})});
+</script>
+</body>
+</html>
